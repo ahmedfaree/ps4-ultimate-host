@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html manifest="manifest.appcache">
+<head>
+    <meta charset="UTF-8">
+    <title>PS4 Ultimate Exploit Host (9.00 - 14.04)</title>
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; font-family: system-ui; text-align: center; direction: rtl; }
+        .container { max-width: 800px; margin: auto; padding: 20px; }
+        select, button { padding: 12px 24px; font-size: 16px; border-radius: 8px; border: none; margin: 10px; }
+        select { background-color: #1e293b; color: white; }
+        button { background-color: #3b82f6; color: white; cursor: pointer; font-weight: bold; }
+        button:hover { background-color: #2563eb; }
+        #status-box { background-color: #1e293b; padding: 15px; border-radius: 8px; border-left: 4px solid #3b82f6; display: inline-block; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>مستضيف جيلبريك PS4 الشامل والمستقر</h1>
+    <p>يدعم التحديثات من إصدار 9.00 وحتى أحدث إصدار 14.04</p>
+
+    <!-- قائمة اختيار النظام يدوياً -->
+    <label for="fw-select">اختر إصدار جهازك يدوياً:</label>
+    <select id="fw-select">
+        <option value="9.00">PS4 FW 9.00 (pOOBs4)</option>
+        <option value="11.00">PS4 FW 11.00 (PSFree)</option>
+        <option value="14.00">PS4 FW 14.00 (Slopkit)</option>
+        <option value="14.02">PS4 FW 14.02 (Afterglow)</option>
+        <option value="14.04" selected>PS4 FW 14.04 (Wobkot Latest)</option>
+    </select>
+
+    <br>
+    <button onclick="launchAutoExploit()">التشغيل التلقائي الذكي</button>
+    <button onclick="launchExploit()">تفعيل الإصدار المختار يدوياً</button>
+
+    <br>
+    <div id="status-box">الحالة: جاهز بانتظار أمرك...</div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
