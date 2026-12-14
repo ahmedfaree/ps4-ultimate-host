@@ -1,8 +1,10 @@
 CACHE MANIFEST
-# التحديث الأول: 2026-12-14
-
+# تحديث خاص بدعم إصدار 14.04 الشامل
 index.html
-exploit.js
+main.js
+
+# ملف حمولة GoldHEN الخاص بإصدار 14.04
+payloads/goldhen_v2.4b18.14.bin
 
 NETWORK:
 *
