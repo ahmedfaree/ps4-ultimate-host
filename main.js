@@ -46,15 +46,15 @@ function launchAutoExploit() {
     }
 }
 
-// محاكاة تشغيل الثغرات المتقدمة للإصدارات الحديثة 14.0x
+// دالة تشغيل الثغرة المخصصة لإصدار 14.04 الحديث
 function run_Modern_Exploit_Chain(firmware) {
     var status = document.getElementById("status-box");
     
-    // سحب كود الـ Exploit Chain المخصص للإصدار الأحدث من مجلد السيرفر الخاص بك
-    status.innerHTML = "جاري تفعيل ثغرة الكيرنل المستقرة للأنظمة الحديثة عبر الأوفلاين كاش...";
-    
-    // إرسال حمولة GoldHEN المحدثة (مثل نسخة المطور SaudiDos الخاصة بـ 14.04)
+    status.innerHTML = "جاري تهيئة سلسلة ثغرات 14.04 (Wobkot/Slopkit Afterglow)...";
+    status.style.color = "#ffea00";
+
+    // هنا نقوم باستدعاء ملف الحمولة الحقيقي الذي قمنا برفعه لإصدار 14.04
     setTimeout(function() {
-        loadPayload("payloads/goldhen_v2.4b18.14_modern.bin");
-    }, 3000);
+        loadPayload("payloads/goldhen_v2.4b18.14.bin");
+    }, 2000);
 }
